@@ -1,0 +1,17 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["config:recommended"],
+  "timezone": "Europe/Madrid",
+  "schedule": ["* 0-7 * * 1"],
+  "minimumReleaseAge": "14 days",
+  "platformAutomerge": false,
+  "automerge": false,
+  "labels": ["dependencies"],
+  "assignees": ["raulfdeztdo"],
+  "assignAutomerge": false,
+  "packageRules": [
+    { "matchUpdateTypes": ["minor", "patch", "digest"], "groupName": "actualizaciones semanales" },
+    { "matchUpdateTypes": ["major"], "dependencyDashboardApproval": true }
+  ],
+  "vulnerabilityAlerts": { "labels": ["security"] }
+}

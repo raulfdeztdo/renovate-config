@@ -1,0 +1,7 @@
+{
+  "packageRules": [
+    { "matchUpdateTypes": ["minor", "patch", "digest"], "automerge": true },
+    { "matchUpdateTypes": ["minor"], "matchCurrentVersion": "/^[~^]?0\\./", "automerge": false, "groupName": "menores 0.x" },
+    { "matchUpdateTypes": ["major"], "automerge": false }
+  ]
+}
